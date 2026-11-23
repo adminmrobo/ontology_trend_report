@@ -1,0 +1,141 @@
+{
+ "version": "1.0",
+ "made": "2026-11-24",
+ "via": "rehang-2026-11-24",
+ "domains": [
+  "logic",
+  "llm"
+ ],
+ "note": "분야 뼈대 주제에 다시 걸기(ai-lab-retrofit 15장). links는 자동 후보이며 틀린 줄은 지우면 된다. 빌드 스크립트가 있는 저장소는 빌드 끝에 rehang.apply_overlay()가 이 파일을 적용한다.",
+ "topics": {
+  "lab:topic/graph-rag": {
+   "ko": "그래프 RAG",
+   "en": "Graph RAG",
+   "domain": [
+    "llm"
+   ],
+   "level": 3
+  },
+  "lab:topic/hallucination": {
+   "ko": "환각",
+   "en": "Hallucination",
+   "domain": [
+    "llm"
+   ],
+   "level": 3
+  },
+  "lab:topic/knowledge-graph": {
+   "ko": "지식 그래프",
+   "en": "Knowledge graphs",
+   "domain": [
+    "ai",
+    "dl"
+   ],
+   "level": 4
+  },
+  "lab:topic/ontology-reasoning": {
+   "ko": "온톨로지 추론",
+   "en": "Ontology reasoning",
+   "domain": [
+    "logic"
+   ],
+   "level": 3
+  },
+  "lab:topic/planning-agents": {
+   "ko": "계획과 반복 실행",
+   "en": "Planning and iteration",
+   "domain": [
+    "llm"
+   ],
+   "level": 4
+  },
+  "lab:topic/rag": {
+   "ko": "검색 증강 생성",
+   "en": "Retrieval-augmented generation",
+   "domain": [
+    "ai",
+    "llm"
+   ],
+   "level": 4
+  },
+  "lab:topic/rdf-owl": {
+   "ko": "RDF·OWL",
+   "en": "RDF and OWL",
+   "domain": [
+    "logic"
+   ],
+   "level": 3
+  }
+ },
+ "links": {
+  "lab:concept/hallucination": {
+   "topic": "lab:topic/hallucination",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "환각"
+  },
+  "lab:concept/knowledge-graph": {
+   "topic": "lab:topic/knowledge-graph",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "지식 그래프"
+  },
+  "lab:concept/llm-agent": {
+   "topic": "lab:topic/planning-agents",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "에이전트"
+  },
+  "lab:concept/ontology": {
+   "topic": "lab:topic/ontology-reasoning",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "온톨로지"
+  },
+  "lab:concept/ontology-learning": {
+   "topic": "lab:topic/ontology-reasoning",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "온톨로지 학습"
+  },
+  "lab:concept/semantic-layer": {
+   "topic": "lab:topic/rdf-owl",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "시맨틱 계층"
+  },
+  "lab:method/graphrag": {
+   "topic": "lab:topic/graph-rag",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "GraphRAG"
+  },
+  "lab:method/llm-ontology-drafting": {
+   "topic": "lab:topic/ontology-reasoning",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "LLM으로 온톨로지 초안 쓰기"
+  },
+  "lab:method/rag": {
+   "topic": "lab:topic/rag",
+   "score": 3,
+   "why": "사람이 고름",
+   "ko": "RAG (검색 증강 생성)"
+  },
+  "lab:metric/kg-fact-count": {
+   "topic": "lab:topic/knowledge-graph",
+   "score": 2,
+   "why": "주제 이름이 개념 이름에 들어 있음",
+   "ko": "지식 그래프 사실 수"
+  }
+ },
+ "retag": {
+  "from": [
+   "ai"
+  ],
+  "to": [
+   "logic",
+   "ai"
+  ]
+ }
+}
